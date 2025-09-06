@@ -1,12 +1,14 @@
-# 电商AI预测项目 - 投资人报告
+# E-commerce Prediction Cases
+
+> 基于随机森林算法的电商数据智能分析与预测报告
 
 ## 📊 项目概述
 
-这是一个专业的电商AI预测项目投资人报告展示页面，基于随机森林算法对电商数据进行深度分析和预测。
+本项目展示了一个完整的电商数据分析和预测系统，使用随机森林机器学习算法对电商平台的用户行为、销售趋势和客户生命周期价值进行深度分析和预测。
 
-## 🚀 在线访问
+## 🌐 在线访问
 
-**[点击查看投资人报告](https://your-username.github.io/ecommerce-investor-report/)**
+**GitHub Pages**: [https://your-username.github.io/E-commerce-Prediction-Cases/](https://your-username.github.io/E-commerce-Prediction-Cases/)
 
 ## 📈 报告内容
 
@@ -28,10 +30,10 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/your-username/ecommerce-investor-report.git
+git clone https://github.com/your-username/E-commerce-Prediction-Cases.git
 
 # 进入项目目录
-cd ecommerce-investor-report
+cd E-commerce-Prediction-Cases
 
 # 直接在浏览器中打开 index.html
 # 或使用本地服务器
